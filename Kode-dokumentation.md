@@ -10,4 +10,4 @@ Hent element id
 * **li:** Opret et li tag (categoriesNav ul li).
 * **a:** Opret et a tag(link) (categoriesNav ul li a). inden i a skal der kategorinavn ligge.
 * **Placering:** Alle de ovenstående elementer skal øverst på webstedet efter hinanden.
-* ** Hændelseshåndtering:** Når brugeren trykker på "kategorinavn" knappen, skal getProductsByCategory(category)kaldes.
+* **Hændelseshåndtering:** Når brugeren trykker på "kategorinavn" knappen, skal getProductsByCategory(category)kaldes.
